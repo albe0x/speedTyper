@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.gameDiv{
+  @apply text-2xl font-extrabold bg-gray-900 text-white
+}
+
+button{
+  @apply py-1 px-2 border border-2 border-white rounded-xl hover:scale-102 hover:-translate-y-1 hover:bg-blue-950 transition-transform 
+}
